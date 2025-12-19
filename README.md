@@ -1,2 +1,2 @@
-# Information_Systems_Security_Project
-Project made for Information Systems Security subject 
+# Information Systems Security Project
+Project made for the Information Systems Security subject 
